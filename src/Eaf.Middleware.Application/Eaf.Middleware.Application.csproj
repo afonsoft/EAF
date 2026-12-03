@@ -25,7 +25,7 @@
     <ItemGroup>
 		<PackageReference Include="EPPlus" Version="8.7.2" />
 		<PackageReference Include="Riok.Mapperly" Version="4.3.1" />
-		<PackageReference Include="Abp" Version="10.5.1" />
+		<PackageReference Include="Abp" Version="10.5.2" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.10" />
 		<PackageReference Include="MimeKit" Version="4.17.0" />
         <PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
@@ -44,10 +44,10 @@
         <PackageReference Update="SourceLink.Create.CommandLine" Version="2.8.3" />
     </ItemGroup>
     <ItemGroup>
-		<PackageReference Include="Abp.AutoMapper" Version="10.5.1" />
+		<PackageReference Include="Abp.AutoMapper" Version="10.5.2" />
 		<PackageReference Include="AutoMapper" Version="14.0.0" />
-        <PackageReference Include="Abp.MailKit" Version="10.5.1" />
-        <PackageReference Include="Abp.Web.Common" Version="10.5.1" />
+        <PackageReference Include="Abp.MailKit" Version="10.5.2" />
+        <PackageReference Include="Abp.Web.Common" Version="10.5.2" />
         <PackageReference Include="Owl.reCAPTCHA" Version="9.0.0" />
     </ItemGroup>
 </Project>
