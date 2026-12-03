@@ -14,8 +14,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Abp" Version="10.5.1" />
-    <PackageReference Include="Abp.AutoMapper" Version="10.5.1" />
+    <PackageReference Include="Abp" Version="10.5.2" />
+    <PackageReference Include="Abp.AutoMapper" Version="10.5.2" />
     <PackageReference Include="Riok.Mapperly" Version="4.3.1" />
   </ItemGroup>
 
